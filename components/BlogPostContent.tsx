@@ -1,4 +1,5 @@
 import { headers } from "next/headers";
+import Link from "next/link";
 import type { BlogPost } from "@/data/content";
 import { siteConfig } from "@/data/content";
 import BreadcrumbJsonLd from "./BreadcrumbJsonLd";
@@ -25,6 +26,7 @@ export default async function BlogPostContent({ post }: { post: BlogPost }) {
     description: post.metaDescription,
     author: { "@id": `${siteConfig.url}/#person` },
     datePublished: post.publishedDate,
+    dateModified: post.updatedDate ?? post.publishedDate,
     url: `${siteConfig.url}/blog/${post.slug}`,
     mainEntityOfPage: `${siteConfig.url}/blog/${post.slug}`,
   };
@@ -52,8 +54,14 @@ export default async function BlogPostContent({ post }: { post: BlogPost }) {
             {post.title}
           </h1>
           <p className="mt-4 text-sm uppercase tracking-wide text-white/50">
-            <time dateTime={post.publishedDate}>{formatDate(post.publishedDate)}</time> · Roy De
-            La Torre
+            {post.updatedDate ? (
+              <>
+                Updated <time dateTime={post.updatedDate}>{formatDate(post.updatedDate)}</time>
+              </>
+            ) : (
+              <time dateTime={post.publishedDate}>{formatDate(post.publishedDate)}</time>
+            )}{" "}
+            · Roy De La Torre
           </p>
         </Reveal>
 
@@ -118,6 +126,21 @@ export default async function BlogPostContent({ post }: { post: BlogPost }) {
             );
           })}
         </Reveal>
+
+        {post.relatedLinks && (
+          <Reveal stagger={false} className="mt-12">
+            <h2 className="mb-4 text-xl font-semibold text-white md:text-2xl">Related</h2>
+            <ul className="space-y-2">
+              {post.relatedLinks.map((link) => (
+                <li key={link.href} className="text-sm md:text-base">
+                  <Link href={link.href} className="text-accent underline underline-offset-4">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+        )}
 
         <Reveal stagger={false} className="mt-16 text-center">
           <ObfuscatedEmailLink className="inline-block rounded-full bg-white px-8 py-3.5 text-sm font-semibold text-black transition-colors duration-300 hover:bg-accent">

@@ -189,7 +189,7 @@
         "items": [
           "Part-time (20 hrs/week), international: $1,200–2,400/month (~₱68k–135k)",
           "Part-time, PH-based company: ₱25k–45k/month",
-          "Maintenance / support retainer, per site: $150–400/month"
+          "Maintenance / support retainer, per site: ₱2,500–7,500/month (PH), $150–400/month (international)"
         ]
       },
       {
@@ -329,57 +329,124 @@
   },
   {
     "slug": "seo-rates-philippines",
-    "title": "SEO Rates & Packages in the Philippines (2026): What You Actually Pay For",
-    "metaTitle": "SEO Rates & Packages Philippines (2026): Real Prices",
-    "metaDescription": "SEO pricing in the Philippines for 2026: audit, speed optimization and monthly SEO package rates in pesos and dollars, plus what each one actually includes.",
+    "title": "SEO Rates & Packages in the Philippines (2026): Monthly Prices from ₱8,000",
+    "metaTitle": "SEO Rates & Packages Philippines 2026: ₱8K–₱25K/mo",
+    "metaDescription": "SEO rates in the Philippines for 2026: monthly SEO packages at ₱8,000, ₱15,000 and ₱25,000, what freelancers vs agencies charge, and what each package includes.",
     "keywords": [
       "SEO rates Philippines",
       "SEO pricing Philippines",
       "SEO packages Philippines",
       "SEO rates and packages in the Philippines",
       "how much does SEO cost Philippines",
+      "monthly SEO package Philippines",
       "affordable SEO services Philippines"
     ],
-    "excerpt": "Real 2026 SEO rates in the Philippines: what a technical SEO audit, page speed work, and a monthly SEO package cost, and how to tell a fair quote from one that will waste your budget.",
+    "excerpt": "SEO in the Philippines costs about ₱8,000–₱25,000 a month from a freelancer and ₱15,000–₱60,000+ from an agency. Here are my 2026 monthly SEO packages, what each one includes, and how to judge a quote.",
     "publishedDate": "2026-11-17",
+    "updatedDate": "2026-12-11",
     "content": [
       {
         "type": "paragraph",
-        "text": "SEO in the Philippines costs anywhere from a few thousand pesos to six figures a month, and the price alone tells you very little. Below are the rates I quote in 2026 as a Metro Manila-based SEO specialist, broken down by package, plus what each one includes so you can compare quotes on what's actually delivered."
+        "text": "SEO in the Philippines costs about ₱8,000–₱25,000 a month when you hire a freelancer, ₱15,000–₱60,000 a month from a small or mid-sized agency, and ₱60,000–₱150,000+ a month for competitive e-commerce or multi-location campaigns. My own monthly SEO packages are ₱8,000, ₱15,000 and ₱25,000. Below is what each tier includes, what agencies charge for comparison, and how to tell a fair quote from one that wastes your budget."
       },
       {
         "type": "heading",
-        "text": "SEO rates in the Philippines at a glance"
+        "text": "SEO rates in the Philippines at a glance (2026)"
+      },
+      {
+        "type": "paragraph",
+        "text": "These ranges are based on the rates Philippine freelancers and agencies publish on their own pricing pages in 2026."
       },
       {
         "type": "table",
         "headers": [
-          "SEO package",
-          "Rate",
+          "Who you hire",
+          "Typical monthly rate",
+          "What you usually get"
+        ],
+        "rows": [
+          [
+            "Freelance SEO specialist",
+            "₱8,000–₱25,000/month",
+            "Technical fixes, on-page optimization, Search Console monitoring, local SEO basics"
+          ],
+          [
+            "Small to mid-sized agency",
+            "₱15,000–₱60,000/month",
+            "A team covering technical SEO, content writing and some link building"
+          ],
+          [
+            "Established agency, competitive niches",
+            "₱60,000–₱150,000+/month",
+            "E-commerce, multi-location or national campaigns with content and link acquisition at scale"
+          ],
+          [
+            "One-off technical SEO audit",
+            "₱20,000–₱60,000",
+            "A full site audit, often with the fixes implemented"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "My monthly SEO packages"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Package",
+          "Monthly rate",
+          "Time each month",
           "Best for"
         ],
         "rows": [
           [
-            "Technical SEO audit + implementation",
-            "$400–1,000 (~₱22,500–56,000)",
-            "Sites that aren't showing up in Google and nobody knows why"
+            "Starter",
+            "₱8,000/month",
+            "About 10 hours",
+            "Small local businesses that need the basics fixed and monitored"
           ],
           [
-            "PageSpeed / Core Web Vitals optimization",
-            "$250–600 (~₱14,000–34,000)",
-            "Slow sites, failing Core Web Vitals in Search Console"
+            "Growth",
+            "₱15,000/month",
+            "About 20 hours",
+            "Service businesses competing in Metro Manila or nationwide"
           ],
           [
-            "Ongoing SEO, billed hourly (local PH clients)",
-            "₱500–900/hr",
-            "Monthly fixes, monitoring, and on-page updates"
-          ],
-          [
-            "Ongoing SEO, billed hourly (international clients)",
-            "$15–30/hr",
-            "Overseas businesses hiring direct"
+            "Pro",
+            "₱25,000/month",
+            "About 35 hours",
+            "WooCommerce stores and larger sites with many pages to optimize"
           ]
         ]
+      },
+      {
+        "type": "paragraph",
+        "text": "International clients are billed $15–30/hr. One-off work is quoted separately: a technical SEO audit with the fixes implemented is about ₱22,500–₱56,000, and PageSpeed / Core Web Vitals optimization is about ₱14,000–₱34,000."
+      },
+      {
+        "type": "heading",
+        "text": "What each SEO package includes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Starter (₱8,000): monthly Search Console review, fixing crawl and indexing errors, rewriting titles and meta descriptions on pages with impressions but no clicks, Google Business Profile check, and a plain-language monthly report",
+          "Growth (₱15,000): everything in Starter, plus on-page optimization of your key service pages, internal linking, schema markup, Core Web Vitals monitoring, and keyword tracking for your target searches",
+          "Pro (₱25,000): everything in Growth, plus product and category page optimization for stores, technical fixes for large sites, content briefs for new pages, and a monthly strategy call"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "My packages cover technical and on-page SEO. They don't include blog writing or link building. If a quote at a similar price promises both, ask how many hours actually go into each."
+      },
+      {
+        "type": "heading",
+        "text": "Freelancer or agency: which should you hire?"
+      },
+      {
+        "type": "paragraph",
+        "text": "I started my career as a developer at SEO Hacker, one of the best-known SEO agencies in the Philippines. From August 2022 to December 2025, their SEO team ran the audits and I applied the fixes on client websites. Agencies make sense when you need content writing, link building and reporting handled by a team at the same time. If your site's problem is technical (slow pages, indexing errors, weak on-page SEO), a freelancer who does the work themselves is usually the better value, because you're not paying for account management layers."
       },
       {
         "type": "heading",
@@ -397,20 +464,15 @@
       },
       {
         "type": "heading",
-        "text": "What a monthly SEO package should include"
-      },
-      {
-        "type": "paragraph",
-        "text": "Most Philippine small businesses don't need a big monthly agency retainer. They need a few hours each month of someone checking Search Console, fixing what broke, and improving the pages that are close to ranking. At ₱500–900/hr, 10 hours a month comes to roughly ₱5,000–9,000. That time typically covers:"
+        "text": "What makes SEO cost more or less"
       },
       {
         "type": "list",
         "items": [
-          "Monthly Search Console review: new errors, pages dropping out of the index, queries gaining impressions",
-          "Rewriting titles and descriptions on pages that get impressions but no clicks",
-          "Internal linking from new content to the pages you want to rank",
-          "Keeping plugins, schema, and sitemaps working after site updates",
-          "A short report in plain language: what changed, what improved, what's next"
+          "Competition: ranking for one service in one city costs far less than ranking nationwide or for international keywords",
+          "Site size: a 10-page business site needs much less work each month than a store with hundreds of products",
+          "Starting point: a site with indexing errors and slow pages needs fixing before ongoing SEO can pay off",
+          "Deliverables: content writing and link building add a lot of hours, so check whether a quote includes them"
         ]
       },
       {
@@ -428,6 +490,14 @@
       },
       {
         "type": "heading",
+        "text": "Is a ₱5,000/month SEO package worth it?"
+      },
+      {
+        "type": "paragraph",
+        "text": "At typical freelance rates of ₱500–₱900 an hour, ₱5,000 buys roughly 6–10 hours of work a month. That is enough to monitor Search Console and fix small issues on a simple site, but not enough to improve rankings in a competitive market. If a ₱5,000 package also promises content and backlinks, the work is being spread too thin to matter."
+      },
+      {
+        "type": "heading",
         "text": "How long until SEO shows results?"
       },
       {
@@ -440,7 +510,189 @@
       },
       {
         "type": "paragraph",
-        "text": "If you're not sure what your site needs, start with a technical SEO audit. You'll get a clear list of what's holding the site back and what it costs to fix, before committing to anything monthly. See my SEO services page for the full scope, or the pricing page for every rate in one place."
+        "text": "If you're not sure what your site needs, start with a technical SEO audit. You'll get a clear list of what's holding the site back and what it costs to fix, before committing to a monthly package."
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "SEO services in the Philippines",
+        "href": "/services/seo"
+      },
+      {
+        "label": "All rates on one page",
+        "href": "/pricing"
+      },
+      {
+        "label": "WordPress maintenance cost in the Philippines",
+        "href": "/blog/wordpress-maintenance-cost-philippines"
+      }
+    ]
+  },
+  {
+    "slug": "wordpress-maintenance-cost-philippines",
+    "title": "WordPress Maintenance Cost in the Philippines (2026): Monthly Plans Compared",
+    "metaTitle": "WP Site Maintenance Cost Philippines (2026): Real Rates",
+    "metaDescription": "How much WordPress (WP) site maintenance costs in the Philippines in 2026: ₱1,500–₱20,000/month depending on the provider, what each tier includes, and my plans from ₱2,500.",
+    "keywords": [
+      "WordPress maintenance cost Philippines",
+      "WP site maintenance Philippines",
+      "WP maintenance Philippines",
+      "WordPress maintenance Philippines",
+      "WordPress maintenance services Philippines",
+      "website maintenance cost Philippines",
+      "WordPress care plan Philippines"
+    ],
+    "excerpt": "WordPress maintenance in the Philippines costs about ₱1,500–₱5,000 a month for a small business site and ₱6,500–₱20,000 for agency care plans. Here's what each price level actually covers.",
+    "publishedDate": "2026-12-11",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "WordPress maintenance in the Philippines costs about ₱1,500–₱5,000 a month for a small business site from a freelancer, and ₱6,500–₱20,000 a month for agency care plans or WooCommerce stores. Paid yearly, that's roughly ₱18,000–₱65,000. My own WP maintenance plans run ₱2,500–₱7,500 a month. Here is what you get at each price level, and what cheap plans usually skip."
+      },
+      {
+        "type": "heading",
+        "text": "WordPress maintenance rates in the Philippines (2026)"
+      },
+      {
+        "type": "paragraph",
+        "text": "These ranges are based on the monthly care plans Philippine freelancers and agencies publish on their own sites in 2026."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Type of plan",
+          "Typical monthly rate",
+          "What's usually covered"
+        ],
+        "rows": [
+          [
+            "Budget freelancer",
+            "₱500–₱2,000/month",
+            "Plugin and core updates, sometimes backups. Usually no testing or monitoring"
+          ],
+          [
+            "Small business plan",
+            "₱1,500–₱5,000/month",
+            "Updates, backups, uptime monitoring, basic security scans"
+          ],
+          [
+            "Agency care plan",
+            "₱6,500–₱20,000/month",
+            "Tested updates, daily backups, security hardening, support hours, reports"
+          ],
+          [
+            "WooCommerce / large sites",
+            "₱7,500–₱20,000+/month",
+            "Checkout testing after updates, priority response, more support hours"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "My WordPress maintenance plans"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plan",
+          "Monthly rate",
+          "Best for"
+        ],
+        "rows": [
+          [
+            "Basic",
+            "₱2,500/month",
+            "Brochure and small business sites with few plugins"
+          ],
+          [
+            "Business",
+            "₱4,500/month",
+            "Sites with many plugins, forms, or regular content changes"
+          ],
+          [
+            "WooCommerce",
+            "From ₱7,500/month",
+            "Online stores where a broken update means lost orders"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          "Basic (₱2,500): monthly plugin, theme and core updates, weekly offsite backups, uptime monitoring, a monthly malware scan, and a short report",
+          "Business (₱4,500): everything in Basic, plus updates tested on a staging copy first, daily backups, security hardening, and time for small fixes and content edits",
+          "WooCommerce (from ₱7,500): everything in Business, plus checkout and payment testing after every update and priority response if the store goes down"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "International clients pay $150–400/month per site. Cleaning up a site that's already hacked is quoted separately, at about ₱17,000–₱45,000 depending on how bad the infection is."
+      },
+      {
+        "type": "heading",
+        "text": "What cheap maintenance plans usually skip"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Testing: clicking \"Update all\" on a live site is how most WordPress sites break. Major updates should be tested on staging first",
+          "Restorable backups: a backup that has never been restored might not work when you need it",
+          "Security: updates alone don't stop brute-force logins or exposed file permissions",
+          "Reports: if you don't get a list of what was updated and fixed, you can't tell whether the work was done"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What a monthly WP maintenance routine looks like"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Back up the full site (files and database) before any change",
+          "Read changelogs, then update plugins one at a time, testing major version jumps on staging",
+          "Update WordPress core and the theme after checking PHP compatibility",
+          "Scan for malware and review failed logins and file changes",
+          "Check uptime history, page speed, forms and checkout",
+          "Send a short report of what changed and anything that needs a decision"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Is WordPress maintenance worth paying for?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fixing a hacked or broken site usually costs more than several months of maintenance, and the site is down while it's being fixed. If your site brings in leads or sales, a ₱2,500–₱4,500 plan costs less than one bad day. If it's a simple site you rarely touch and you're comfortable updating it yourself, you can do it on your own, as long as you back up first and test big updates."
+      },
+      {
+        "type": "heading",
+        "text": "How often should a WordPress site be updated?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Security updates should go in within days of release. Regular plugin and theme updates are fine monthly, as long as someone checks the changelogs and tests major version jumps before they reach the live site."
+      },
+      {
+        "type": "heading",
+        "text": "Can you maintain a WordPress site you didn't build?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Yes. Most of the sites I maintain were built by someone else. I start with a look at the current setup (hosting, plugins, backups and security) so we both know what we're working with before the first month."
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "WordPress maintenance services in the Philippines",
+        "href": "/services/wordpress-maintenance"
+      },
+      {
+        "label": "How I update WordPress safely (full checklist)",
+        "href": "/blog/how-to-update-wordpress-safely"
+      },
+      {
+        "label": "All rates on one page",
+        "href": "/pricing"
       }
     ]
   }

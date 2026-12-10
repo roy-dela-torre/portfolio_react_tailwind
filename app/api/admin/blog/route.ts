@@ -87,7 +87,8 @@ export async function PUT(request: NextRequest) {
   if (body.slug !== originalSlug && posts.some((p) => p.slug === body.slug)) {
     return NextResponse.json({ error: `A post with slug "${body.slug}" already exists.` }, { status: 409 });
   }
-  posts[index] = body;
+  // Merge so fields the editor form doesn't expose (updatedDate, relatedLinks) survive a save.
+  posts[index] = { ...posts[index], ...body };
   await writePosts(posts);
   return NextResponse.json(body);
 }

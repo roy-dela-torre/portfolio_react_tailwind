@@ -294,8 +294,8 @@ export const pricing = {
     },
     {
       label: "Maintenance / Support Retainer, per Site",
-      rate: "$150–400/month",
-      note: "Updates, backups, security monitoring, and minor fixes.",
+      rate: "From ₱2,500/month",
+      note: "PH sites ₱2,500–7,500/month (WooCommerce at the upper end); international clients $150–400/month. Updates, backups, security monitoring, and minor fixes.",
     },
   ] satisfies PricingTier[],
   projects: [
@@ -599,9 +599,9 @@ export const serviceDetails: Record<string, ServiceDetailData> = {
   seo: {
     slug: "seo",
     title: "SEO Services",
-    metaTitle: "SEO Services Philippines | Rates & Packages from ₱14k",
+    metaTitle: "SEO Services Philippines | Monthly Packages from ₱8,000",
     metaDescription:
-      "SEO rates & packages in the Philippines: technical SEO audits, Core Web Vitals fixes and monthly on-page SEO by a Manila-based specialist. From $250 (~₱14k).",
+      "SEO services in the Philippines by a Manila-based developer with 3+ years applying SEO fixes at an agency: monthly packages from ₱8,000, audits and Core Web Vitals fixes.",
     keywords: [
       "SEO specialist Philippines",
       "technical SEO audit Philippines",
@@ -616,7 +616,7 @@ export const serviceDetails: Record<string, ServiceDetailData> = {
     ],
     h1: "SEO Services in the Philippines",
     intro:
-      "I'm Roy De La Torre, an SEO specialist based in Metro Manila, Philippines. I help WordPress and custom-built sites get found through technical fixes, on-page optimization, and the same Core Web Vitals work I apply to my own projects. Audits and optimization work typically run $250 to $1,000.",
+      "Monthly SEO packages start at ₱8,000. I'm Roy De La Torre, a developer and SEO specialist based in Metro Manila, Philippines. I started my career as a developer at SEO Hacker, where for over three years I applied the SEO team's audit fixes on client websites. I help WordPress and custom-built sites get found through technical fixes, on-page optimization, and Core Web Vitals work. Packages run ₱8,000, ₱15,000 or ₱25,000 a month depending on your site's size and competition, and one-off technical audits are quoted separately.",
     whatsIncluded: [
       "Technical SEO audits (crawlability, indexing, site structure)",
       "On-page SEO (titles, meta descriptions, header hierarchy, internal linking)",
@@ -632,7 +632,7 @@ export const serviceDetails: Record<string, ServiceDetailData> = {
       {
         question: "How much does SEO cost in the Philippines?",
         answer:
-          "My SEO rates: a technical SEO audit with the fixes implemented runs $400–1,000 (about ₱22,500–56,000), page speed and Core Web Vitals work runs $250–600, and ongoing monthly SEO is billed at ₱500–900/hr for local clients or $15–30/hr for international clients.",
+          "Freelance SEO in the Philippines typically costs ₱8,000–₱25,000 a month, and agencies charge ₱15,000–₱60,000+. My monthly SEO packages are ₱8,000 (Starter, about 10 hours), ₱15,000 (Growth, about 20 hours) and ₱25,000 (Pro, about 35 hours). A one-off technical SEO audit with the fixes implemented runs about ₱22,500–56,000, and international clients are billed $15–30/hr.",
         link: { label: "See the full SEO rates breakdown", href: "/blog/seo-rates-philippines" },
       },
       {
@@ -729,9 +729,9 @@ export const serviceDetails: Record<string, ServiceDetailData> = {
   "wordpress-maintenance": {
     slug: "wordpress-maintenance",
     title: "WordPress Maintenance & Security",
-    metaTitle: "WordPress Maintenance Philippines | Monthly Plans from ₱8.5k",
+    metaTitle: "WordPress Maintenance Philippines | Plans from ₱2,500/mo",
     metaDescription:
-      "Monthly WP maintenance in the Philippines: safe plugin & core updates, daily backups, uptime monitoring and malware cleanup by a Manila-based developer. From $150/mo (~₱8.5k).",
+      "WordPress maintenance in the Philippines from ₱2,500/month: updates tested before they go live, backups that actually restore, uptime monitoring and hacked-site cleanup by a Manila-based developer.",
     keywords: [
       "WordPress maintenance services Philippines",
       "WP site maintenance Philippines",
@@ -749,7 +749,7 @@ export const serviceDetails: Record<string, ServiceDetailData> = {
     ],
     h1: "WordPress Maintenance Services in the Philippines",
     intro:
-      "I'm Roy De La Torre, a WordPress developer based in Metro Manila, Philippines, and I handle monthly WordPress maintenance for business sites here and abroad. That means updating plugins, themes, and core without breaking your live site, running backups that have actually been tested, monitoring uptime, and keeping the site secure. Most broken or hacked WordPress sites I'm asked to fix trace back to skipped maintenance: an outdated plugin, a weak admin password, or an unpatched core file. Maintenance retainers run $150–400/month per site (about ₱8,500–22,500), and one-off malware cleanup runs $300–800.",
+      "WordPress maintenance plans start at ₱2,500/month per site. I'm Roy De La Torre, a WordPress developer based in Metro Manila, Philippines, and I handle monthly WordPress maintenance for business sites here and abroad. That means updating plugins, themes, and core without breaking your live site, running backups that have actually been tested, monitoring uptime, and keeping the site secure. Most broken or hacked WordPress sites I'm asked to fix trace back to skipped maintenance: an outdated plugin, a weak admin password, or an unpatched core file. For Philippine businesses, plans run ₱2,500–7,500/month per site depending on the site's size and whether it's a WooCommerce store. International clients pay $150–400/month.",
     sections: [
       {
         heading: "My Monthly WP Maintenance Checklist",
@@ -782,6 +782,7 @@ export const serviceDetails: Record<string, ServiceDetailData> = {
       },
     ],
     relatedLinks: [
+      { label: "WordPress maintenance cost in the Philippines (2026 rates compared)", href: "/blog/wordpress-maintenance-cost-philippines" },
       { label: "How I update WordPress safely (full checklist)", href: "/blog/how-to-update-wordpress-safely" },
       { label: "WordPress developer rates in the Philippines", href: "/blog/wordpress-developer-cost-philippines" },
       { label: "See full pricing", href: "/pricing" },
@@ -798,7 +799,7 @@ export const serviceDetails: Record<string, ServiceDetailData> = {
       {
         question: "How much does WordPress maintenance cost in the Philippines?",
         answer:
-          "My WordPress maintenance retainers run $150–400/month per site (about ₱8,500–22,500), depending on how many plugins the site runs, whether it's a WooCommerce store, and how much small-fix time you need each month. Malware cleanup for an already-hacked site is quoted separately at $300–800.",
+          "For Philippine businesses, my WordPress maintenance plans run ₱2,500–7,500/month per site. A simple business or brochure site starts at ₱2,500, sites with more plugins or regular content changes cost around ₱4,500, and WooCommerce stores start at ₱7,500 because every update has to be checked against checkout. International clients pay $150–400/month. Malware cleanup for an already-hacked site is quoted separately at $300–800.",
         link: { label: "See maintenance pricing", href: "/pricing" },
       },
       {
@@ -857,7 +858,10 @@ export type BlogPost = {
   keywords: string[];
   excerpt: string;
   publishedDate: string;
+  // Set when a post's content or prices are revised, so Google sees it as fresh.
+  updatedDate?: string;
   content: BlogContentBlock[];
+  relatedLinks?: { label: string; href: string }[];
 };
 
 export const blogPosts: BlogPost[] = blogPostsData as BlogPost[];
